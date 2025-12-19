@@ -1,0 +1,40 @@
+﻿body
+{
+}
+.barra{
+    margin: 40px;
+    width: 200px;
+    border-bottom: solid 6px #333;
+    height: 26px;
+    animation: barra 2s alternate infinite ease-in-out;
+}
+.bola{
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #0094ff;
+    position: relative;
+    animation: movimento 2s alternate infinite ease-in-out, rodar 2s alternate infinite ease-in-out;
+}
+.bola::before{
+    content: "";
+    width: 5px;
+    height: 5px;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 8px;
+}
+@keyframes barra{
+    0%{transform: rotate(-15deg)}
+    100%{transform: rotate(15deg);}
+}
+@keyframes movimento{
+    0%{margin-left: 85%}
+    100%{margin-left: 0%;}
+}
+@keyframes rodar{
+    0%{transform: rotate(0deg)}
+    100%{transform: rotate(-360deg)}
+}
